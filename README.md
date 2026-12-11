@@ -63,7 +63,7 @@ By priority: 2 Critical, 2 Major, 1 Minor, 1 Trivial.
 
 - Completed test cases with status and linked bug IDs (`Test cases` sheet)
 - Six bug reports with ID, title, steps, expected and actual result, and priority (`Bug reports` sheet)
-- Full spreadsheet: [`Urban Routes - Sprint 1.xlsx`](./Urban%20Routes%20-%20Sprint%201.xlsx) *(add the exported file to the repo and adjust this link)*
+- Full spreadsheet: [https://docs.google.com/spreadsheets/d/1pK0pf6yDFBHAICjFD9zWZWBSNnl36Vp_/edit?gid=671114750#gid=671114750]
 
 ## Tools and techniques
 
