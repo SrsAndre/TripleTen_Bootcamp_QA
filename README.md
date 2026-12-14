@@ -10,7 +10,7 @@ Each project has its own folder with a detailed README: the task, the approach, 
 
 | # | Project | Folder |
 |---|---|---|
-| 1 | [Regression testing of Urban Routes](#1-regression-testing-of-urban-routes) | [`project-1-regression-testing`]([./project-1-regression-testing](https://github.com/SrsAndre/TripleTen_Bootcamp_QA/tree/Project_Sprint_01)) |
+| 1 | [Regression testing of Urban Routes](#1-regression-testing-of-urban-routes) | [`project-1-regression-testing`](./project-1-regression-testing) |
 | 2 | [Test design for the "Add driver's license" form](#2-test-design-for-the-add-drivers-license-form) | [`project-2-test-design`](./project-2-test-design) |
 | 3 | [Web application testing: car sharing](#3-web-application-testing-car-sharing) | [`project-3-web-app-testing`](./project-3-web-app-testing) |
 | 4 | [API testing of Urban Grocers](#4-api-testing-of-urban-grocers) | [`project-4-api-testing`](./project-4-api-testing) |
@@ -46,7 +46,7 @@ I searched server logs from the Linux console with `grep` and `awk` to find requ
 
 The projects from **sprints 7, 8 and 9** (introduction to test automation, web application test automation and the final project) are not in this repository. They are in a **TripleTen repository**:
 
-> https://github.com/SrsAndre/QA-Brazil_Python_Automation
+https://github.com/SrsAndre/QA-Brazil_Python_Automation
 
 ## Tools and techniques used across the projects
 
