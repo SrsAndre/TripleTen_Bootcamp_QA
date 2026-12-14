@@ -4,19 +4,19 @@ This repository collects the projects I completed during the **QA Engineer bootc
 
 The projects follow the work of a QA engineer from start to finish: regression testing, test design, web, API and mobile testing, working with logs and databases, and test automation. Most of them use the same fictional products (Urban Routes, Urban Grocers and Urban Lunch), so each project builds on the previous one.
 
-Each project has its own folder with a detailed README: the task, the approach, the results and the lessons learned.
+Each project has its own write-up: the task, the approach, the results and the lessons learned. The write-ups are on `main`, and each project also has its own branch.
 
 ## Projects
 
-| # | Project | Folder |
-|---|---|---|
-| 1 | [Regression testing of Urban Routes](#1-regression-testing-of-urban-routes) | [`project-1-regression-testing`](./project-1-regression-testing) |
-| 2 | [Test design for the "Add driver's license" form](#2-test-design-for-the-add-drivers-license-form) | [`project-2-test-design`](./project-2-test-design) |
-| 3 | [Web application testing: car sharing](#3-web-application-testing-car-sharing) | [`project-3-web-app-testing`](./project-3-web-app-testing) |
-| 4 | [API testing of Urban Grocers](#4-api-testing-of-urban-grocers) | [`project-4-api-testing`](./project-4-api-testing) |
-| 5 | [Mobile app testing: Urban Lunch](#5-mobile-app-testing-urban-lunch) | [`project-5-mobile-app-testing`](./project-5-mobile-app-testing) |
-| 6 | [Log analysis in the console and SQL queries](#6-log-analysis-in-the-console-and-sql-queries) | [`project-6-console-and-sql`](./project-6-console-and-sql) |
-| 7 to 9 | Test automation and final project | See the note below |
+| # | Project | Write-up | Branch |
+|---|---|---|---|
+| 1 | [Regression testing of Urban Routes](#1-regression-testing-of-urban-routes) | [`project_1_regression_testing.md`](./project_1_regression_testing.md) | [`Project_Sprint_01`](https://github.com/SrsAndre/TripleTen_Bootcamp_QA/tree/Project_Sprint_01) |
+| 2 | [Test design for the "Add driver's license" form](#2-test-design-for-the-add-drivers-license-form) | [`project_02_test_design.md`](./project_02_test_design.md) | [`Project_02`](https://github.com/SrsAndre/TripleTen_Bootcamp_QA/tree/Project_02) |
+| 3 | [Web application testing: car sharing](#3-web-application-testing-car-sharing) | [`project_03_web_app_testing.md`](./project_03_web_app_testing.md) | [`Project_Sprint_03`](https://github.com/SrsAndre/TripleTen_Bootcamp_QA/tree/Project_Sprint_03) |
+| 4 | [API testing of Urban Grocers](#4-api-testing-of-urban-grocers) | [`project_04_api_testing.md`](./project_04_api_testing.md) | [`Project_Sprint_04`](https://github.com/SrsAndre/TripleTen_Bootcamp_QA/tree/Project_Sprint_04) |
+| 5 | [Mobile app testing: Urban Lunch](#5-mobile-app-testing-urban-lunch) | [`project_05_mobile_app_testing.md`](./project_05_mobile_app_testing.md) | [`Project_Sprint_05`](https://github.com/SrsAndre/TripleTen_Bootcamp_QA/tree/Project_Sprint_05) |
+| 6 | [Log analysis in the console and SQL queries](#6-log-analysis-in-the-console-and-sql-queries) | [`project_06_console_and_SQL.md`](./project_06_console_and_SQL.md) | [`Project_Sprint_06`](https://github.com/SrsAndre/TripleTen_Bootcamp_QA/tree/Project_Sprint_06) |
+| 7 to 9 | Test automation and final project | See the note below | n/a |
 
 ### 1. Regression testing of Urban Routes
 
@@ -62,7 +62,7 @@ https://github.com/SrsAndre/QA-Brazil_Python_Automation
 
 ## About the bootcamp projects
 
-The applications and data used in these projects belong to TripleTen's training environments. They are fictional products created for teaching, so no real systems or customers are involved. Private Jira boards and temporary test servers are not linked; the bug IDs are listed in each project's README instead.
+The applications and data used in these projects belong to TripleTen's training environments. They are fictional products created for teaching, so no real systems or customers are involved. Private Jira boards and temporary test servers are not linked; the bug IDs are listed in each project's write-up instead.
 
 ## Author
 
