@@ -81,7 +81,7 @@ The cases cover both sides of each limit (1 and 2 characters, 14 and 16 characte
 
 - `Equivalence classes` sheet: classes, boundaries, test values and positive/negative classification for three fields
 - `Test cases` sheet: 9 documented test cases for the "First name" field
-- Full spreadsheet: [`Urban Routes - Sprint 2.xlsx`](./Urban%20Routes%20-%20Sprint%202.xlsx) *(add the exported file to the repo and adjust this link)*
+- Full spreadsheet: [https://docs.google.com/spreadsheets/d/15u-GFDJS3oakpm7erF_eCopB1PCRk-gr/edit?gid=983500814#gid=983500814]
 
 ## Tools
 
